@@ -1,6 +1,6 @@
 {{ define "main" }}
 <header class="top"><nav>
-<a href="#research">Research</a><a href="#talks">Talks</a><a href="#education">Education</a><a href="#teaching">Teaching</a><a href="#awards">Awards</a><a href="#beyond">Beyond research</a><a href="#contact">Contact</a><a href="{{ "cv.pdf" | relURL }}">CV (PDF)</a>
+<a href="#research">Research</a><a href="#talks">Talks</a><a href="#education">Education</a><a href="#teaching">Teaching</a><a href="#awards">Awards</a><a href="#beyond">Beyond research</a><a href="#contact">Contact</a><a href="{{ "Anna_Steinberg_Schulten_CV.pdf" | relURL }}">CV (PDF)</a>
 </nav></header>
 <main>
 <section class="hero">
@@ -26,7 +26,7 @@
 <ul class="list">{{ range .Site.Data.awards }}<li><span class="when">{{ .when }}</span><div>{{ .what }}</div></li>{{ end }}</ul></section>
 <section id="beyond"><h2>Beyond research</h2><div class="beyond"><span class="owl" aria-hidden="true">{{ partial "owl.html" . | safeHTML }}</span><div><p>I love learning languages: I speak five languages at least fluently and am learning Spanish and Turkish. I also love to listen to and play music: I sing in a German-Ukrainian choir and play the horn in a local Symphonic Brass Orchestra in Cologne.</p><p>I also have a soft spot for owls.</p></div></div></section>
 <section id="contact"><h2>Contact</h2>
-<p><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a> · <a href="{{ .Site.Params.github }}">GitHub</a> · <a href="{{ .Site.Params.scholar }}">Google Scholar</a> · <a href="{{ .Site.Params.linkedin }}">LinkedIn</a> · <a href="{{ "cv.pdf" | relURL }}">CV (PDF)</a></p></section>
+<p><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a> · <a href="{{ .Site.Params.github }}">GitHub</a> · <a href="{{ .Site.Params.scholar }}">Google Scholar</a> · <a href="{{ .Site.Params.linkedin }}">LinkedIn</a> · <a href="{{ "Anna_Steinberg_Schulten_CV.pdf" | relURL }}">CV (PDF)</a></p></section>
 </main>
 <footer><span>© {{ now.Year }} Anna Steinberg Schulten</span>{{ if .Site.Params.mysite.credit }}<span>Created using <a href="https://gking.harvard.edu/mysite">GaryKing.org/mysite</a></span>{{ end }}</footer>
 {{ if .Site.Params.mysite.discovery }}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Anna Steinberg Schulten","affiliation":"LMU Munich","email":"mailto:{{ .Site.Params.email }}"}</script>{{ end }}

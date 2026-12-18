@@ -8,8 +8,8 @@
 - group: Working papers
   items:
   - {year: 2026, title: "Beyond Aggregate Performance: A Stratified Evaluation of Multimodal LLMs for Legal-Reference Extraction from German Land-Use Plans", venue: "Working paper", authors: "Ewudor, H., Sommer, F., Steinberg Schulten, A."}
-  - {year: 2026, title: "LMU & TUM NLP at the NTCIR-19 SciClaimEval Task: Structured Evidence and Two-Step Operation Reasoning for Cross-modal Scientific Claim Verification", venue: "Working paper (NTCIR-19 SciClaimEval Shared Task)", authors: "Steinberg Schulten, A., Fraser, A."}
   - {year: 2026, title: "Automated reproducibility assessments in the social and behavioral sciences using large language models", venue: "Preprint, under review at Nature Human Behaviour", authors: "Feuerriegel, S., Holtdirk, T., Marcolongo, P., Steinberg Schulten, A., et al.", url: "https://doi.org/10.21203/rs.3.rs-10313775/v1"}
 - group: Other publications
   items:
   - {year: 2026, title: "Addressing Data Gaps in Climate Change and Sustainability Statistics using Generative AI", venue: "13th Biennial IFC Conference, Bank for International Settlements", authors: "Fehr, M., Oehler, S., Reichenbach, L., Riemer, M., Steinberg Schulten, A., Schierholz, M., Dimmelmeier, A., Sommer, F."}
+  - {year: 2026, title: "LMU & TUM NLP at the NTCIR-19 SciClaimEval Task: Structured Evidence and Two-Step Operation Reasoning for Cross-modal Scientific Claim Verification", venue: "Proceedings of the 19th NTCIR Conference (NTCIR-19), Tokyo; shared-task system paper (SciClaimEval)", authors: "Steinberg Schulten, A., Fraser, A.", url: "https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/13-NTCIR19-SCICLAIMEVAL-SteinbergSchultenA.pdf"}
